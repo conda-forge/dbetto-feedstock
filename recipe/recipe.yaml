@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: dbetto
-  version: "1.4.2"
+  version: "1.4.3"
   python_min: "3.9"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/dbetto-${{ version }}.tar.gz
-  sha256: a239d73e3fe251ae45a7a18165e5fa01847637ce64189fae7bef6765bec39985
+  sha256: bb3e1cff36841142ed2b3eeb5fee99e8bd6c9c8f7dc15a303b96535b695f3f51
 
 build:
   number: 0
